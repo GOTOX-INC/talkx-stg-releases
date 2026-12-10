@@ -2,7 +2,7 @@
   "schema": 1,
   "env": "stg",
   "repo": "GOTOX-INC/talkx-stg-releases",
-  "updatedAt": "2026-12-10T08:34:23.905Z",
+  "updatedAt": "2026-12-10T08:46:41.574Z",
   "natives": {
     "android": {
       "503": {
@@ -539,7 +539,7 @@
           "mobile-ci-downloader@1+d8999cc9d441"
         ]
       },
-      "status": "pending",
+      "status": "approved",
       "rollout": 100,
       "signature": "pZpZxwd3ADaLe1K9dlXgr-8JeVf-3tIoKF30xwEk-tvZdFK1k95TaeEVnxqWjg3hx_1ZOyBZVW-G5GM7762EYw"
     },
@@ -1645,7 +1645,7 @@
     }
   ],
   "kind": "history",
-  "rev": 49,
+  "rev": 50,
   "events": [
     {
       "at": "2026-10-28T03:17:59.736Z",
@@ -2126,10 +2126,20 @@
       "type": "publish",
       "buildId": "web-4.1.9-240168d",
       "to": "pending"
+    },
+    {
+      "at": "2026-12-10T08:46:41.574Z",
+      "rev": 50,
+      "actor": "ditavo98",
+      "run": "https://github.com/GOTOX-INC/talkx-apps/actions/runs/48507801325",
+      "type": "status",
+      "buildId": "web-4.1.9-240168d",
+      "from": "pending",
+      "to": "approved"
     }
   ],
   "mirror": {
-    "assetId": 859423377,
-    "mirroredAt": "2026-12-10T08:34:35.492Z"
+    "assetId": 859470218,
+    "mirroredAt": "2026-12-10T08:46:47.210Z"
   }
 }

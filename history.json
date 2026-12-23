@@ -2,7 +2,7 @@
   "schema": 1,
   "env": "stg",
   "repo": "GOTOX-INC/talkx-stg-releases",
-  "updatedAt": "2026-12-17T09:25:21.283Z",
+  "updatedAt": "2026-12-23T04:50:32.939Z",
   "natives": {
     "android": {
       "503": {
@@ -488,6 +488,61 @@
     }
   },
   "builds": [
+    {
+      "buildId": "web-4.1.12-a998e19",
+      "webVersion": "4.1.12",
+      "commit": "a998e19ae58ca780ef865c491954167e58a5bc09",
+      "createdAt": "2026-12-23T04:50:18.288Z",
+      "url": "https://github.com/GOTOX-INC/talkx-stg-releases/releases/download/web-4.1.12-a998e19/bundle.zip",
+      "sha256": "ce53e54597a631b223b48e6313d3de304896709c3128d0e7b8093e4adc874765",
+      "size": 2911593,
+      "contentHash": "49a8a02c5f28",
+      "bridgeApiVersion": 1,
+      "capacitor": "8",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "requiredCapabilities": {
+        "android": [
+          "@capacitor/core@8",
+          "@capacitor-community/file-opener@8",
+          "@capacitor-community/media@9",
+          "@capacitor-firebase/messaging@8",
+          "@capacitor/app@8",
+          "@capacitor/app-launcher@8",
+          "@capacitor/browser@8",
+          "@capacitor/filesystem@8",
+          "@capacitor/preferences@8",
+          "@capacitor/share@8",
+          "@capacitor/status-bar@8",
+          "@capawesome/capacitor-badge@8",
+          "@capgo/capacitor-speech-recognition@8",
+          "@capgo/capacitor-updater@8",
+          "mobile-ci-downloader@1+d8999cc9d441"
+        ],
+        "ios": [
+          "@capacitor/core@8",
+          "@capacitor-community/file-opener@8",
+          "@capacitor-community/media@9",
+          "@capacitor-firebase/messaging@8",
+          "@capacitor/app@8",
+          "@capacitor/app-launcher@8",
+          "@capacitor/browser@8",
+          "@capacitor/filesystem@8",
+          "@capacitor/preferences@8",
+          "@capacitor/share@8",
+          "@capacitor/status-bar@8",
+          "@capawesome/capacitor-badge@8",
+          "@capgo/capacitor-speech-recognition@8",
+          "@capgo/capacitor-updater@8",
+          "mobile-ci-downloader@1+d8999cc9d441"
+        ]
+      },
+      "status": "pending",
+      "rollout": 100,
+      "signature": "QG-hrRKx9Pe_nbQ8dQtyTQvx5Vj2Z1rlT8lz-XHlWvjs8mauMtno7TD_KL2-SKBt_URsXth1k4EgeOHHYMK3ZA"
+    },
     {
       "buildId": "web-4.1.10-4ef9397",
       "webVersion": "4.1.10",
@@ -1700,7 +1755,7 @@
     }
   ],
   "kind": "history",
-  "rev": 52,
+  "rev": 53,
   "events": [
     {
       "at": "2026-10-28T03:17:59.736Z",
@@ -2210,10 +2265,19 @@
       "buildId": "web-4.1.10-4ef9397",
       "from": "pending",
       "to": "approved"
+    },
+    {
+      "at": "2026-12-23T04:50:32.939Z",
+      "rev": 53,
+      "actor": "ditavo98",
+      "run": "https://github.com/GOTOX-INC/talkx-apps/actions/runs/51250360789",
+      "type": "publish",
+      "buildId": "web-4.1.12-a998e19",
+      "to": "pending"
     }
   ],
   "mirror": {
-    "assetId": 895027185,
-    "mirroredAt": "2026-12-17T09:25:27.637Z"
+    "assetId": 925835859,
+    "mirroredAt": "2026-12-23T04:50:43.387Z"
   }
 }
